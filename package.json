@@ -1,0 +1,28 @@
+{
+  "name": "pacman",
+  "version": "1.4.3",
+  "description": "A browser Pac-Man clone in vanilla JS + canvas, with a BFS-pathfinding AI auto-player.",
+  "main": "script.js",
+  "type": "module",
+  "scripts": {
+    "start": "http-server -p 8080 -c-1 .",
+    "lint": "eslint .",
+    "lint:fix": "eslint . --fix",
+    "format": "prettier --write \"**/*.{js,json,css,md,html}\"",
+    "test": "node --experimental-vm-modules ./node_modules/jest/bin/jest.js",
+    "test:coverage": "npm run test -- --coverage"
+  },
+  "repository": { "type": "git", "url": "git+https://github.com/duikland/pacman.git" },
+  "keywords": ["pacman", "game", "canvas", "javascript", "ai"],
+  "license": "ISC",
+  "jest": { "collectCoverageFrom": ["gameLogic.js"], "testEnvironment": "node" },
+  "devDependencies": {
+    "@eslint/js": "^10.0.1",
+    "eslint": "^10.0.2",
+    "globals": "^17.4.0",
+    "http-server": "^14.1.1",
+    "jest": "^30.2.0",
+    "playwright": "^1.59.1",
+    "prettier": "^3.8.1"
+  }
+}
